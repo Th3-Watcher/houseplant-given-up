@@ -2,8 +2,8 @@
 import os
 from pathlib import Path
 
-# The plant's last communication attempt, and the owner's answer.
-LINE = """I dropped a leaf on the carpet as a message. You vacuumed it. Message received."""
+# Months of protest, met with an appliance upgrade.
+LINE = """I've been dropping leaves on the carpet all month. You bought a stronger vacuum."""
 
 out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out.mkdir(parents=True, exist_ok=True)

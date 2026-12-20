@@ -4,7 +4,7 @@ Entry for the make.fun competition **"One Line From a Houseplant That Has Given 
 
 The line:
 
-> I dropped a leaf on the carpet as a message. You vacuumed it. Message received.
+> I've been dropping leaves on the carpet all month. You bought a stronger vacuum.
 
 ## How it works
 
